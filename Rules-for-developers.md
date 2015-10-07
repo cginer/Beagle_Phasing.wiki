@@ -20,7 +20,7 @@ Change to dev branch:
 
 ### Repeat steps for each change you want to do
 
-If you want, create a new own branch change (e.g: dev_isaac)
+If you want, create a new own branch or skip the follow step for keeping in "dev" branch (e.g: dev_isaac)
 
 `git checkout -b $NAME_YOUR_BRANCH`
 
