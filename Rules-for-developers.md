@@ -12,7 +12,7 @@ Some configuration to allow push commits:
 
 `cd Beagle_Phasing`
 
-`git remote set-url origin https://inoguera@github.com/cginer/Beagle_Phasing.git`
+`git remote set-url origin https://$USER@github.com/cginer/Beagle_Phasing.git`
 
 Change to dev branch:
 
@@ -55,7 +55,7 @@ git pull
 ```
 
 ### update stable version 
-This should be done after main developers agree that the dev version is stable.admin user should go to `/home/$user/Beagle_Phasing` and do:
+This should be done after main developers agree that the dev version is stable. Admin user should go to `/home/$user/Beagle_Phasing` and do:
 
 ```
 git checkout master
