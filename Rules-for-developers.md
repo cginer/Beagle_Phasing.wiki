@@ -27,7 +27,7 @@ If you want, create a new own branch or skip the follow step for keeping in "dev
 When you are sure your changes work well, add each new or modified file and commit it:
 
 `git add $FILE_CHANGED`
-`git commit -a -m '$MESSAGE'`
+`git commit -m '$MESSAGE'`
 
 Then just push to server:
 
@@ -61,9 +61,4 @@ This should be done after main developers agree that the dev version is stable. 
 git checkout master
 git merge dev
 git push
-```
-After that you should update the stable version in the right master local folder. Got to `/home/dcastellano/shared/Phased.Inversions`, and do:
-
-```
-git pull
 ```
